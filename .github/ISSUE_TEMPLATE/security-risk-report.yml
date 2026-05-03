@@ -1,0 +1,29 @@
+name: Security or trust risk
+description: Report a security, trust, impersonation, or credential risk
+title: "[Risk]: "
+labels: ["security-risk"]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: textarea
+    id: risk
+    attributes:
+      label: Risk description
+      description: What is the risk?
+    validations:
+      required: true
+  - type: input
+    id: evidence
+    attributes:
+      label: Evidence
+      description: Link to source, code, issue, or behavior
+  - type: textarea
+    id: suggested_action
+    attributes:
+      label: Suggested action
+      description: Add risk tag, remove project, mark as stale, etc.
+

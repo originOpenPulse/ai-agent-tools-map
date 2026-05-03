@@ -1,0 +1,63 @@
+name: Project submission
+description: Submit a new AI agent tool or related project
+title: "[Project]: "
+labels: ["project-submission"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Homepage or GitHub URL
+    validations:
+      required: true
+  - type: textarea
+    id: one_liner
+    attributes:
+      label: One-line description
+      description: What is this project?
+    validations:
+      required: true
+  - type: textarea
+    id: pain_point
+    attributes:
+      label: Pain point
+      description: What problem does it solve?
+    validations:
+      required: true
+  - type: textarea
+    id: best_for
+    attributes:
+      label: Best for
+      description: Who should use it?
+    validations:
+      required: true
+  - type: textarea
+    id: not_for
+    attributes:
+      label: Not for
+      description: Who should not use it?
+  - type: input
+    id: alternatives
+    attributes:
+      label: Alternatives
+      description: Similar projects, separated by commas
+  - type: checkboxes
+    id: risks
+    attributes:
+      label: Risk tags
+      options:
+        - label: requires_api_key
+        - label: executes_shell
+        - label: modifies_files
+        - label: uploads_code
+        - label: stores_memory
+        - label: requires_public_webhook
+        - label: needs_admin_permission
+        - label: unclear_license
+        - label: experimental
+

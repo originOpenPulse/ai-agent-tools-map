@@ -1,0 +1,291 @@
+projects:
+  - id: cc-connect
+    name: cc-connect
+    repo: https://github.com/chenhg5/cc-connect
+    primary_category: remote-agent-control
+    secondary_categories: [open-platform]
+    project_type: open_source
+    status: active
+    architecture_layers: [entry_layer, bridge_layer, runtime_layer]
+    one_liner: 多聊天平台到 AI coding agent 的消息桥接器。
+    solves: 把人的移动办公入口和本地 coding agent 执行现场连接起来。
+    best_for: 国内办公平台远程控制 Claude Code / Codex。
+    not_for: 复杂长期记忆和多 agent 编排平台。
+    pain_points: [remote_control, domestic_office_platform, multi_platform_entry]
+    scenarios: [personal_developer, engineering_team]
+    risk_tags: [requires_api_key, executes_shell, modifies_files]
+    alternatives: [OpenACP, HAPI, ccgram]
+    last_checked_at: 2026-05-03
+
+  - id: openacp
+    name: OpenACP
+    repo: https://github.com/Open-ACP/OpenACP
+    primary_category: remote-agent-control
+    project_type: open_source
+    status: active
+    architecture_layers: [bridge_layer, runtime_layer]
+    one_liner: 自托管多平台 agent bridge。
+    solves: 统一 Telegram、Discord、Slack 和多个 coding agent 的接入协议。
+    best_for: 海外聊天平台接入 Claude Code、Codex、Gemini 等 agent。
+    not_for: 强依赖钉钉、飞书、企业微信的国内办公平台场景。
+    pain_points: [remote_control, overseas_chat_platform, multi_platform_entry]
+    scenarios: [personal_developer, engineering_team]
+    risk_tags: [requires_api_key, executes_shell, modifies_files, self_hosting_required]
+    alternatives: [cc-connect, HAPI, ccgram]
+    last_checked_at: 2026-05-03
+
+  - id: hapi
+    name: HAPI
+    repo: https://github.com/tiann/hapi
+    primary_category: remote-agent-control
+    project_type: open_source
+    status: active
+    architecture_layers: [entry_layer, runtime_layer]
+    one_liner: 本地 coding agent 的 Web/PWA/手机遥控器。
+    solves: 离开电脑后仍然能查看、输入和批准本地 agent 任务。
+    best_for: 手机或 Web 遥控本地 Claude Code / Codex。
+    not_for: 企业聊天平台工作流和多平台机器人生态。
+    pain_points: [remote_control, permission_approval]
+    scenarios: [personal_developer]
+    risk_tags: [requires_api_key, executes_shell, modifies_files]
+    alternatives: [cc-connect, OpenACP]
+    last_checked_at: 2026-05-03
+
+  - id: ccgram
+    name: ccgram
+    repo: https://github.com/jsayubi/ccgram
+    primary_category: remote-agent-control
+    project_type: open_source
+    status: active
+    architecture_layers: [entry_layer, bridge_layer]
+    one_liner: Telegram 控制 Claude Code 的轻量工具。
+    solves: 个人开发者只想用 Telegram 控制 Claude Code。
+    best_for: Telegram 单入口远程控制。
+    not_for: 多平台、多团队、多租户治理。
+    pain_points: [remote_control, overseas_chat_platform]
+    scenarios: [personal_developer]
+    risk_tags: [requires_api_key, executes_shell, modifies_files]
+    alternatives: [OpenACP, HAPI, claude-code-telegram]
+    last_checked_at: 2026-05-03
+
+  - id: topix-relay
+    name: Topix Relay
+    repo: https://github.com/shaike1/relay
+    primary_category: remote-agent-control
+    project_type: open_source
+    status: experimental
+    architecture_layers: [entry_layer, bridge_layer]
+    one_liner: 一个 Telegram topic 对应一个 Claude Code 项目会话。
+    solves: 多项目挤在一个聊天窗口里容易混乱。
+    best_for: Telegram forum topics 管理多项目。
+    not_for: 不使用 Telegram forum 的用户。
+    pain_points: [remote_control, overseas_chat_platform]
+    scenarios: [personal_developer]
+    risk_tags: [requires_api_key, executes_shell, modifies_files, experimental]
+    alternatives: [ccgram, OpenACP]
+    last_checked_at: 2026-05-03
+
+  - id: openclaw
+    name: OpenClaw
+    repo: https://github.com/openclaw/openclaw
+    primary_category: agent-platform
+    project_type: open_source
+    status: active
+    architecture_layers: [entry_layer, platform_layer]
+    one_liner: 本地运行的个人 AI assistant gateway。
+    solves: 单个 bot 太散，需要统一管理入口、skills、模型和工具。
+    best_for: 搭建常驻个人 AI 助手。
+    not_for: 只想轻量远程控制 Claude Code 的场景。
+    pain_points: [multi_platform_entry, long_term_memory, skills_accumulation]
+    scenarios: [personal_developer, engineering_team]
+    risk_tags: [requires_api_key, stores_memory, self_hosting_required]
+    alternatives: [Hermes Agent, Zylos, SwarmClaw]
+    last_checked_at: 2026-05-03
+
+  - id: hermes-agent
+    name: Hermes Agent
+    repo: https://github.com/NousResearch/hermes-agent
+    primary_category: agent-platform
+    project_type: open_source
+    status: active
+    architecture_layers: [entry_layer, platform_layer, runtime_layer]
+    one_liner: 带记忆、skills、自学习循环和消息网关的长期 agent。
+    solves: 普通 agent 每次会话都像重新开始，经验难以沉淀。
+    best_for: 需要长期记忆、skills 沉淀和跨平台连续性的个人 agent。
+    not_for: 只想做轻量消息转发的场景。
+    pain_points: [long_term_memory, skills_accumulation, multi_platform_entry]
+    scenarios: [personal_developer, researcher]
+    risk_tags: [requires_api_key, stores_memory, executes_shell]
+    alternatives: [OpenClaw, Zylos, SwarmClaw]
+    last_checked_at: 2026-05-03
+
+  - id: zylos
+    name: Zylos
+    repo: https://github.com/zylos-ai/zylos-core
+    primary_category: agent-platform
+    project_type: open_source
+    status: experimental
+    architecture_layers: [platform_layer, runtime_layer]
+    one_liner: 带记忆、调度和通信能力的 agent 基础设施。
+    solves: 长周期任务需要跨会话记忆和持续跟进。
+    best_for: 长期记忆、定时任务和持续协作 agent。
+    not_for: 偶尔远程控制一次 Claude Code。
+    pain_points: [long_term_memory, multi_agent_collaboration]
+    scenarios: [personal_developer, engineering_team]
+    risk_tags: [requires_api_key, stores_memory, executes_shell, experimental]
+    alternatives: [OpenClaw, Hermes Agent, SwarmClaw]
+    last_checked_at: 2026-05-03
+
+  - id: swarmclaw
+    name: SwarmClaw
+    repo: https://github.com/swarmclawai/swarmclaw
+    primary_category: agent-platform
+    project_type: open_source
+    status: experimental
+    architecture_layers: [platform_layer, runtime_layer]
+    one_liner: 自托管多 agent runtime 和编排系统。
+    solves: 一个 agent 难以完成复杂工程分工。
+    best_for: 多 agent 协作和多 provider runtime。
+    not_for: 小型个人单 agent 任务。
+    pain_points: [multi_agent_collaboration, long_term_memory]
+    scenarios: [engineering_team, researcher]
+    risk_tags: [requires_api_key, stores_memory, executes_shell, experimental]
+    alternatives: [Zylos, OpenClaw, Hermes Agent]
+    last_checked_at: 2026-05-03
+
+  - id: open-codesign
+    name: Open CoDesign
+    repo: https://github.com/OpenCoworkAI/open-codesign
+    primary_category: ai-design
+    project_type: open_source
+    status: active
+    architecture_layers: [artifact_layer]
+    one_liner: 本地优先的 Claude Design 替代品。
+    solves: 不想被 Claude Design 云端和单模型锁定。
+    best_for: 本地生成页面、slides、PDF、HTML 原型。
+    not_for: 直接修改已有前端代码的视觉编辑场景。
+    pain_points: [design_generation]
+    scenarios: [ai_product_manager, designer_developer]
+    risk_tags: [requires_api_key]
+    alternatives: [Open Design, SuperDesign, open-artifacts]
+    last_checked_at: 2026-05-03
+
+  - id: open-design
+    name: Open Design
+    repo: https://github.com/nexu-io/open-design
+    primary_category: ai-design
+    project_type: open_source
+    status: active
+    architecture_layers: [artifact_layer, runtime_layer]
+    one_liner: 本地优先、多 agent 的 AI design environment。
+    solves: 设计生成需要多模型、多 agent、多格式和设计系统。
+    best_for: 用 Claude Code、Codex、Cursor 等 agent 生成设计产物。
+    not_for: 只想要极简 artifacts 预览的场景。
+    pain_points: [design_generation]
+    scenarios: [designer_developer, ai_product_manager]
+    risk_tags: [requires_api_key, self_hosting_required]
+    alternatives: [Open CoDesign, SuperDesign]
+    last_checked_at: 2026-05-03
+
+  - id: superdesign
+    name: SuperDesign
+    repo: https://github.com/superdesigndev/superdesign
+    primary_category: ai-design
+    project_type: open_source
+    status: active
+    architecture_layers: [entry_layer, artifact_layer]
+    one_liner: IDE 内 AI 产品设计 agent。
+    solves: 设计工具离代码太远，开发者需要在 IDE 内生成 UI mock。
+    best_for: Cursor、Windsurf、Claude Code、VS Code 内做 UI 探索。
+    not_for: 纯云端设计协作平台。
+    pain_points: [design_generation]
+    scenarios: [designer_developer, personal_developer]
+    risk_tags: [requires_api_key]
+    alternatives: [Open CoDesign, Open Design]
+    last_checked_at: 2026-05-03
+
+  - id: moldui
+    name: MoldUI
+    repo: https://github.com/Manavarya09/moldui
+    primary_category: ai-design
+    project_type: open_source
+    status: experimental
+    architecture_layers: [entry_layer, artifact_layer]
+    one_liner: 浏览器里可视化编辑真实代码。
+    solves: 纯 prompt 很难表达“把这个按钮挪一点”这类视觉修改。
+    best_for: 对已有前端应用做可视化 UI 调整。
+    not_for: 从零生成完整产品原型。
+    pain_points: [visual_code_editing]
+    scenarios: [designer_developer]
+    risk_tags: [requires_api_key, modifies_files, experimental]
+    alternatives: [SuperDesign, design-extract]
+    last_checked_at: 2026-05-03
+
+  - id: design-extract
+    name: design-extract
+    repo: https://github.com/Manavarya09/design-extract
+    primary_category: ai-design
+    project_type: open_source
+    status: active
+    architecture_layers: [artifact_layer]
+    one_liner: 从网站提取设计系统的 MCP/CLI。
+    solves: AI 生成 UI 缺少具体设计语言和 tokens。
+    best_for: 提取颜色、字体、间距、组件和 design tokens。
+    not_for: 直接生成完整应用。
+    pain_points: [design_system_extraction, design_generation]
+    scenarios: [designer_developer, ai_product_manager]
+    risk_tags: [requires_api_key]
+    alternatives: [MoldUI, interface-design]
+    last_checked_at: 2026-05-03
+
+  - id: mythos-skill
+    name: mythos-skill
+    repo: https://github.com/chitinlabs/mythos-skill
+    primary_category: reasoning-research
+    project_type: plugin
+    status: experimental
+    architecture_layers: [research_layer, runtime_layer]
+    one_liner: Claude Code 的 Mythos 风格推理 skill。
+    solves: 复杂工程任务容易过早动手、缺少审查和验证闭环。
+    best_for: 复杂代码分析、审计、规划和多方案比较。
+    not_for: 直接替代 Claude Mythos 模型。
+    pain_points: [deep_reasoning]
+    scenarios: [personal_developer, researcher]
+    risk_tags: [experimental]
+    alternatives: [Tree of Thoughts, Reflexion]
+    last_checked_at: 2026-05-03
+
+  - id: coconut
+    name: COCONUT
+    repo: https://github.com/facebookresearch/coconut
+    primary_category: reasoning-research
+    project_type: research
+    status: research
+    architecture_layers: [research_layer, model_layer]
+    one_liner: 连续潜空间推理研究项目。
+    solves: 文本 chain-of-thought 不一定能表达所有内部推理。
+    best_for: 学习 latent reasoning 和前沿推理研究。
+    not_for: 生产可用 agent 工具。
+    pain_points: [deep_reasoning]
+    scenarios: [researcher]
+    risk_tags: [experimental]
+    alternatives: [Tree of Thoughts, Recurrent Transformer]
+    last_checked_at: 2026-05-03
+
+  - id: nadirclaw
+    name: NadirClaw
+    repo: https://github.com/NadirRouter/NadirClaw
+    primary_category: model-router
+    project_type: open_source
+    status: experimental
+    architecture_layers: [model_layer]
+    one_liner: OpenAI-compatible 模型路由和成本优化代理。
+    solves: 所有请求都打高级模型会导致成本过高。
+    best_for: Claude Code、Codex、Cursor、OpenClaw 的模型成本控制。
+    not_for: 远程控制或消息平台接入。
+    pain_points: [model_cost_control]
+    scenarios: [personal_developer, engineering_team]
+    risk_tags: [requires_api_key, experimental]
+    alternatives: [LiteLLM]
+    last_checked_at: 2026-05-03
+

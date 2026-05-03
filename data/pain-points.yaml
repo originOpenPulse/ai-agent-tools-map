@@ -1,0 +1,53 @@
+pain_points:
+  - id: remote_control
+    name: 远程控制
+    description: 人离开电脑后仍然能查看、输入、批准 agent 任务。
+
+  - id: permission_approval
+    name: 权限批准
+    description: agent 执行命令或修改文件前，需要人远程确认。
+
+  - id: multi_platform_entry
+    name: 多平台入口
+    description: 把 Telegram、Slack、钉钉、飞书等入口统一接到 agent。
+
+  - id: domestic_office_platform
+    name: 国内办公平台
+    description: 接入钉钉、飞书、企业微信、QQ 等国内协同入口。
+
+  - id: overseas_chat_platform
+    name: 海外聊天平台
+    description: 接入 Telegram、Discord、Slack 等海外平台。
+
+  - id: long_term_memory
+    name: 长期记忆
+    description: agent 能记住偏好、历史任务和长期上下文。
+
+  - id: skills_accumulation
+    name: Skills 沉淀
+    description: 把做事经验沉淀成可复用能力。
+
+  - id: multi_agent_collaboration
+    name: 多 Agent 协作
+    description: 多个 agent 分工完成复杂任务。
+
+  - id: safe_execution
+    name: 安全执行
+    description: 控制 agent 读写文件、执行命令和访问网络的边界。
+
+  - id: model_cost_control
+    name: 模型成本控制
+    description: 简单任务走便宜模型，复杂任务走高级模型。
+
+  - id: design_generation
+    name: 设计生成
+    description: 从自然语言生成 UI、原型、页面、幻灯片或设计产物。
+
+  - id: visual_code_editing
+    name: 可视化改代码
+    description: 直接在浏览器点选真实 UI，再让 AI 修改代码。
+
+  - id: deep_reasoning
+    name: 深度推理
+    description: 更稳定地做多步推理、反思、搜索和验证。
+

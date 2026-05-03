@@ -1,0 +1,23 @@
+name: Project update
+description: Update status, links, category, or risk tags for an existing project
+title: "[Update]: "
+labels: ["project-update"]
+body:
+  - type: input
+    id: project
+    attributes:
+      label: Project name
+    validations:
+      required: true
+  - type: textarea
+    id: update
+    attributes:
+      label: What should be updated?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source or evidence
+      description: Link to commit, release, issue, docs, or project page
+

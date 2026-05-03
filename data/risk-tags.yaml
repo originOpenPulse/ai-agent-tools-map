@@ -1,0 +1,24 @@
+risk_tags:
+  - id: requires_api_key
+    description: 需要输入第三方 API key。
+  - id: executes_shell
+    description: 可以执行 shell 命令。
+  - id: modifies_files
+    description: 可以修改本地文件。
+  - id: uploads_code
+    description: 可能上传代码或上下文到远程服务。
+  - id: stores_memory
+    description: 保存长期记忆或用户偏好。
+  - id: requires_public_webhook
+    description: 需要公网 webhook 或内网穿透。
+  - id: needs_admin_permission
+    description: 需要平台管理员授权。
+  - id: unclear_license
+    description: license 不明确。
+  - id: experimental
+    description: 实验性质。
+  - id: low_maintenance
+    description: 维护不活跃。
+  - id: self_hosting_required
+    description: 需要自行部署维护。
+

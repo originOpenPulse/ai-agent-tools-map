@@ -1,0 +1,31 @@
+categories:
+  - id: remote-agent-control
+    name: Remote Agent Control
+    description: 远程控制 AI coding agent 的入口、桥接和会话路由工具。
+    examples: [cc-connect, OpenACP, HAPI, ccgram]
+
+  - id: agent-platform
+    name: Agent Platform
+    description: 长期运行、带记忆、skills、调度和多入口的 agent 平台。
+    examples: [OpenClaw, Hermes Agent, Zylos, SwarmClaw]
+
+  - id: ai-design
+    name: AI Design
+    description: 设计原型、UI 生成、可视化编辑和设计系统提取工具。
+    examples: [Open CoDesign, Open Design, SuperDesign, MoldUI]
+
+  - id: reasoning-research
+    name: Reasoning Research
+    description: 高阶推理、模型架构、推理协议和长链研究方向。
+    examples: [mythos-skill, COCONUT, Tree of Thoughts]
+
+  - id: open-platform
+    name: Open Platform
+    description: 开放平台、开发者生态、OAuth、Webhook、API 和应用市场。
+    examples: [DingTalk, Slack, GitHub, Stripe]
+
+  - id: model-router
+    name: Model Router
+    description: 模型请求路由、成本控制、多 provider 代理。
+    examples: [NadirClaw, LiteLLM]
+
